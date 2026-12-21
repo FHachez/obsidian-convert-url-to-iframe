@@ -1,4 +1,8 @@
 # Obsidian Plugin: Convert a URL (e.g. YouTube) into an iframe (preview) [![GitHub tag (Latest by date)](https://img.shields.io/github/v/tag/FHachez/obsidian-convert-url-to-iframe)](https://github.com/FHachez/obsidian-convert-url-to-iframe/releases) ![GitHub all releases](https://img.shields.io/github/downloads/FHachez/obsidian-convert-url-to-iframe/total)
+
+> **This plugin is no longer actively maintained.** Existing embeds are saved as HTML in your notes and don’t require migration. They still depend on the source site allowing embeds.
+> For new embeds, see [Obsidian’s built-in embeds](https://obsidian.md/help/embed-web-pages) or try [I link therefore iframe](https://github.com/Gilgamesh-Tamarian/obsidian-link-iframe).
+
 **Transform any URL into a preview.**
 
 ![Demo](images/demo-url-to-preview-0.4.0.gif)
